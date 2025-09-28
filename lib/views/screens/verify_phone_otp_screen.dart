@@ -49,6 +49,11 @@ class VerifyPhoneOtpScreen extends StatelessWidget {
                     spacing: 16,
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
+                      Text(
+                        "Otp Screen",
+                        style: TextStyle(fontSize: 25,
+                          fontWeight: FontWeight.w700),),
+                      SizedBox(height: 50,),
                       CustomTextFeild(
                           textInputType: TextInputType.number,
                           labelText: "Otp",
